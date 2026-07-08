@@ -1,6 +1,6 @@
-# Teologando
+# Busca Teológica
 
-Teologando é um projeto voltado a estudos teológicos e apologética cristã, com foco em materiais que apoiem o estudo bíblico e histórico.
+Busca Teológica é um projeto voltado a estudos teológicos e apologética cristã, com foco em materiais que apoiem o estudo bíblico e histórico.
 
 **Visão**
 - Oferecer conteúdo claro e bem fundamentado para quem busca entender questões doutrinárias e históricas à luz das Escrituras.
@@ -32,10 +32,6 @@ npm run build
 ```
 npm start
 ```
-
-**Contribuições**
-- Pull requests e issues são bem-vindos. Abra uma issue para discutir mudanças significativas antes de implementá‑las.
-- Siga convenções de git para commits claros e pequenos.
 
 **Licença**
 - Consulte o arquivo LICENSE neste repositório para detalhes.
